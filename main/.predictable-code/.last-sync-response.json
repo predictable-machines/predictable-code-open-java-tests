@@ -1,0 +1,9 @@
+{"runId": "2723-305443",
+ "response":
+ {"inferSpecs":
+  {"suggestion":
+   "Inference produced no specs. Try `predictable specs infer` with adjusted code paths.",
+   "languages": ["java"],
+   "fileCount": 5,
+   "codePaths": ["src/main/java"]}},
+ "inputsDigest": "7113553871244176326:prove="}
