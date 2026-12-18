@@ -1,1 +1,2 @@
 {"v":1,"at":"2026-12-18T10:55:48.000Z","commit":"d81c06600a6eee7767a46a8094a9fc187d5b3d3e","open":0,"foundCount":null,"fixedCount":null,"newlyCheckedCount":null,"noLongerCheckedCount":null,"found":null,"fixed":null,"requirements":{"verified":0,"violated":0},"foundByIntroducer":null}
+{"v":1,"at":"2026-12-18T10:55:48.000Z","commit":"d81c06600a6eee7767a46a8094a9fc187d5b3d3e","open":0,"foundCount":null,"fixedCount":null,"newlyCheckedCount":null,"noLongerCheckedCount":null,"found":null,"fixed":null,"requirements":{"verified":2,"violated":10},"foundByIntroducer":null}
