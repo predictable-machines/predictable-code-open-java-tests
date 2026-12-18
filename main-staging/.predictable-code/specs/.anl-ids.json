@@ -1,0 +1,28 @@
+{"version": 1,
+ "rows":
+ [{"key": "bank/Account.java|Account.deposit|il1.self-guard", "id": "ANL-0001"},
+  {"key": "bank/Account.java|Account.new|il1.self-guard", "id": "ANL-0002"},
+  {"key": "bank/Account.java|Account.withdraw|il1.self-guard",
+   "id": "ANL-0003"},
+  {"key": "bank/Account.java|Account.withdraw|il2.self-guard",
+   "id": "ANL-0004"},
+  {"key": "bank/Bank.java|Bank.createAccount|il1.self-guard", "id": "ANL-0005"},
+  {"key": "bank/Bank.java|Bank.createAccount|il2.self-guard", "id": "ANL-0006"},
+  {"key": "bank/Bank.java|Bank.deposit|il1.self-guard", "id": "ANL-0007"},
+  {"key": "bank/Bank.java|Bank.transfer|il1.self-guard", "id": "ANL-0008"},
+  {"key": "bank/Bank.java|Bank.transfer|il2.domain-guard", "id": "ANL-0009"},
+  {"key": "bank/Bank.java|Bank.withdraw|il1.self-guard", "id": "ANL-0010"},
+  {"key": "bank/Bank.java|Bank.withdraw|il2.domain-guard", "id": "ANL-0011"},
+  {"key":
+   "bank/Bank.java|Bank.createAccount|desc:`Bank.createAccount` is only called when `initialBalance` is one of 1000 and 500.",
+   "id": "ANL-0012"},
+  {"key":
+   "bank/Bank.java|Bank.deposit|desc:`Bank.deposit` is only called when `amount` is one of 200.",
+   "id": "ANL-0013"},
+  {"key":
+   "bank/Bank.java|Bank.transfer|desc:`Bank.transfer` is only called when `amount` is one of 300.",
+   "id": "ANL-0014"},
+  {"key":
+   "bank/Bank.java|Bank.withdraw|desc:`Bank.withdraw` is only called when `amount` is one of 100.",
+   "id": "ANL-0015"}],
+ "next": 16}

@@ -1,9 +1,25 @@
 {"runId": "2574-77005",
  "response":
- {"inferSpecs":
-  {"suggestion":
-   "Inference produced no specs. Try `predictable specs infer` with adjusted code paths.",
-   "languages": ["java"],
-   "fileCount": 5,
-   "codePaths": ["src/main/java"]}},
+ {"mechanical":
+  {"specsChecked": 5,
+   "requirementsViolated": 10,
+   "requirementsVerified": 2,
+   "requirementsInferred": 22,
+   "requirementCensus":
+   {"witnessUnexercised": 0,
+    "witnessHeld": 0,
+    "violated": 10,
+    "verified": 2,
+    "untested": 0,
+    "tested": 0,
+    "statedFailure": 10,
+    "requirements": 12,
+    "observed": 0,
+    "notDecided": 0,
+    "modules": 5,
+    "documented": 0,
+    "agentVerified": 0},
+   "functionsWithIssues": 5,
+   "findingsTotal": 8,
+   "findingClaims": {"undecided": 0, "defect": 0, "byDesign": 8, "advice": 0}}},
  "inputsDigest": "7113553871244176326:prove="}
